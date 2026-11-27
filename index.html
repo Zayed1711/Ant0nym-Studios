@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ant0nym Studios — I run into a problem, then build its opposite</title>
+  <meta name="description" content="Problems I run into, and what I build to fix them. A build journal by B.M Zayed Mahin.">
+  <meta property="og:title" content="Ant0nym Studios">
+  <meta property="og:description" content="I run into a problem, then build its opposite. This is the record.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1d1b6b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='32' height='64' fill='%231d1b6b'/%3E%3Crect x='32' width='32' height='64' fill='%23ffd60a'/%3E%3Cellipse cx='32' cy='32' rx='13' ry='19' fill='none' stroke='%23f4f1ea' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Interactive layouts only switch on when JS runs; motion extras respect the visitor's setting.
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Ant0nym Studios home">Ant<b>0</b>nym <span class="brand-light">Studios</span></a>
+    <div class="header-right">
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#journal">Journal</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="flip-toggle" type="button" aria-pressed="false" title="Flip the colours"><span class="sr-only">Flip the colours</span></button>
+    </div>
+  </header>
+
+  <!-- Hero: a 0-shaped lens shows the opposite world: swapped colours, every word flipped -->
+  <section class="hero" id="top">
+    <div class="side">
+      <div class="inner">
+        <p class="eyebrow">Build journal · Bangladesh</p>
+        <h1 class="title">Ant0nym<br><em>Studios</em></h1>
+        <p class="lede">I run into a problem, then build its opposite. This is the record.</p>
+        <p class="flipword" aria-hidden="true"><s class="from">Broken</s><span class="arrow">→</span><span class="to">Fixed</span></p>
+      </div>
+    </div>
+    <div class="side flip" aria-hidden="true">
+      <div class="inner">
+        <p class="eyebrow">Break journal · Bangladesh</p>
+        <div class="title">Syn0nym<br><em>Studios</em></div>
+        <p class="lede">I walk out with a fix, then break its twin. This is the rumor.</p>
+        <p class="flipword"><s class="from">Fixed</s><span class="arrow">→</span><span class="to">Broken</span></p>
+      </div>
+    </div>
+    <div class="lens" aria-hidden="true"><span class="lens-hint">Hover to flip</span></div>
+  </section>
+
+  <!-- Antonym band -->
+  <div class="band" aria-hidden="true">
+    <div class="band-run" id="band"></div>
+  </div>
+
+  <main id="main">
+    <!-- Work: colour stage -->
+    <section class="stage" id="work" aria-labelledby="work-title">
+      <div class="ticker" aria-hidden="true"><div class="ticker-run"><span></span><span></span></div></div>
+      <div class="stage-inner">
+        <div class="section-head reveal">
+          <p class="num">01</p>
+          <h2 id="work-title">Work</h2>
+          <p class="section-note">Problems I hit, and what I built instead. Swipe, drag or use the arrows.</p>
+        </div>
+
+        <div class="track">
+          <article class="project" data-bg="var(--indigo)" data-fg="var(--gold)" data-word="Gathered">
+            <div class="card">
+              <p class="pair"><del><span class="sr-only">From </span>Scattered</del><ins><span class="sr-only">to </span>Gathered</ins></p>
+              <div class="project-title">
+                <h3>KhoboraKhobor <span class="bn" lang="bn">খবরাখবর</span></h3>
+                <span class="status live">Live</span>
+              </div>
+              <p>Daily current affairs in one place for job and BCS exam candidates, so they don't have to work through piles of newspapers or wait for a monthly book.</p>
+              <a class="link" href="https://kkhobor.com" target="_blank" rel="noopener">Visit kkhobor.com <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project" data-bg="var(--gold)" data-fg="var(--indigo)" data-word="On course">
+            <div class="card">
+              <p class="pair"><del><span class="sr-only">From </span>Lost</del><ins><span class="sr-only">to </span>On course</ins></p>
+              <div class="project-title">
+                <h3>Waypoint</h3>
+                <span class="status progress">In progress</span>
+              </div>
+              <p>A free study-abroad journey tracker for students in Bangladesh: English and IELTS preparation, documents, statement of purpose and applications. No middleman and no hidden fees.</p>
+              <span class="link muted">Coming soon</span>
+            </div>
+          </article>
+
+          <article class="project" data-bg="var(--emerald)" data-fg="#14142b" data-word="Verified">
+            <div class="card">
+              <p class="pair"><del><span class="sr-only">From </span>Overcharged</del><ins><span class="sr-only">to </span>Verified</ins></p>
+              <div class="project-title">
+                <h3>JaChai <span class="bn" lang="bn">যা চাই করুন যাচাই</span></h3>
+                <span class="status final">Final phase</span>
+              </div>
+              <p>Live prices from 341+ Bangladeshi shops and Facebook pages, with every model grouped into one comparison card, so you stop overpaying.</p>
+              <a class="link" href="https://ja-chai-five.vercel.app/" target="_blank" rel="noopener">Try JaChai <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project" data-bg="var(--coral)" data-fg="#14142b" data-word="Your idea">
+            <div class="card">
+              <p class="pair open"><del><span class="sr-only">From </span>Your problem</del><ins><span class="sr-only">to </span>Next build</ins></p>
+              <div class="project-title">
+                <h3>Your idea here</h3>
+                <span class="status open">Open</span>
+              </div>
+              <p>Hit something annoying that deserves its opposite? Tell me about it. It might become the next entry in the journal.</p>
+              <a class="link" href="#contact">Send it my way <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="stage-nav">
+          <button type="button" class="prev" aria-label="Previous project">←</button>
+          <p class="counter" aria-hidden="true">01 / 04</p>
+          <button type="button" class="next" aria-label="Next project">→</button>
+        </div>
+        <p class="sr-only" aria-live="polite" id="stage-status"></p>
+      </div>
+    </section>
+
+    <!-- Demos -->
+    <section class="section" aria-labelledby="demo-title">
+      <div class="demos">
+        <div class="demos-head reveal">
+          <h3 id="demo-title">Website demos</h3>
+          <p>Hotel websites for Cox's Bazar, plus a base template any hotel can start from. These are demo builds of my work, not the official websites of the businesses named.</p>
+        </div>
+        <ul class="demo-list reveal">
+          <li><h4><a href="https://zayed1711.github.io/White_Orchid/" target="_blank" rel="noopener">Hotel White Orchid</a></h4><p>Kolatoli, Cox's Bazar <span aria-hidden="true">↗</span></p></li>
+          <li><h4><a href="https://zayed1711.github.io/Hotel-Kollol/" target="_blank" rel="noopener">Hotel Kollol</a></h4><p>Laboni Point, Cox's Bazar <span aria-hidden="true">↗</span></p></li>
+          <li><h4><a href="https://zayed1711.github.io/Hotel-Sea-Shore/" target="_blank" rel="noopener">Hotel Sea Shore</a></h4><p>Marine Drive, Cox's Bazar <span aria-hidden="true">↗</span></p></li>
+          <li><h4><a href="https://zayed1711.github.io/Hotel-Base-Template/" target="_blank" rel="noopener">Base hotel template</a></h4><p>Start here, any hotel <span aria-hidden="true">↗</span></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Journal: how each entry is built, then the entries -->
+    <section id="journal" aria-labelledby="journal-title">
+      <div class="story">
+        <div class="story-pin">
+          <p class="story-word" aria-hidden="true">Problem</p>
+          <div class="story-head">
+            <div class="section-head">
+              <p class="num">02</p>
+              <h2 id="journal-title">Journal</h2>
+              <p class="section-note">Every build entry, five steps at a time.</p>
+            </div>
+          </div>
+          <ol class="story-steps">
+            <li data-bg="var(--indigo)" data-fg="var(--gold)" data-word="Problem"><span class="step-num">01 / 05</span><span class="step-title">The problem</span><span class="step-text">Something gets in my way, or someone tells me about theirs.</span></li>
+            <li data-bg="var(--gold)" data-fg="var(--indigo)" data-word="Why"><span class="step-num">02 / 05</span><span class="step-title">Why it mattered</span><span class="step-text">Who it hurts, how often, and what they do about it today.</span></li>
+            <li data-bg="var(--coral)" data-fg="#14142b" data-word="Build"><span class="step-num">03 / 05</span><span class="step-title">How I built it</span><span class="step-text">Vibe coded and shipped fast, with the tools and prompts written down.</span></li>
+            <li data-bg="var(--paper)" data-fg="var(--ink)" data-word="Result"><span class="step-num">04 / 05</span><span class="step-title">What happened</span><span class="step-text">Real users, real numbers, or silence. All of it counts.</span></li>
+            <li data-bg="#14142b" data-fg="#ffd60a" data-word="Broke"><span class="step-num">05 / 05</span><span class="step-title">What broke</span><span class="step-text">The honest part: what failed, and what I changed because of it.</span></li>
+          </ol>
+          <div class="story-dots" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="entries" id="entries"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-inner contact-grid">
+      <div>
+        <div class="section-head reveal">
+          <p class="num">03</p>
+          <h2 id="contact-title">Talk to me directly</h2>
+        </div>
+        <p class="contact-lede reveal">Have a problem or an idea? Send me a message. No forms and no packages.</p>
+        <ul id="links" class="reveal"></ul>
+      </div>
+      <!-- not .reveal: it must be visible on arrival so the photo can morph back from the other page -->
+      <a class="portrait-link" href="about.html" aria-label="B.M Zayed Mahin aka Ant0nym: see my qualifications and portfolio">
+        <figure class="portrait">
+          <img src="images/zayed.webp" alt="" width="774" height="774">
+          <figcaption>B.M Zayed Mahin <span>aka Ant<b>0</b>nym</span></figcaption>
+        </figure>
+        <span class="more">See my portfolio →</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>B.M Zayed Mahin · Bangladesh</p>
+    <p>© <span id="year">2026</span> Ant0nym Studios</p>
+  </footer>
+
+  <script>
+    // 1. Contact: fill in what you want shown. Empty ones stay hidden.
+    const CONTACT = { email: "bm.zayed1711@gmail.com", whatsapp: "" /* digits with country code, e.g. 8801XXXXXXXXX */, facebook: "" /* full URL */, linkedin: "https://www.linkedin.com/in/bmzayed1711/" };
+
+    // 2. Journal: add new entries at the TOP. Leave out any field you don't need.
+    const ENTRIES = [
+      { date: "2026-11-27", title: "Day one", note: "Ant0nym Studios starts today. I'll log the problems I run into, the ideas I want to try, and what I build with vibe coding." }
+      // { date: "", title: "", problem: "", why: "", build: "", result: "", broke: "" }
+    ];
+
+    // 3. Antonym pairs: cycle under the hero title and run along the band.
+    const PAIRS = [['Broken', 'Fixed'], ['Scattered', 'Gathered'], ['Lost', 'On course'], ['Stuck', 'Shipped'], ['Noise', 'Signal'], ['Someday', 'Today']];
+
+    const motion = document.documentElement.classList.contains("motion");
+    const el = (tag, text, parent) => { const n = document.createElement(tag); if (text) n.textContent = text; parent.append(n); return n; };
+    const clamp = (v, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
+
+    // Journal entries
+    const labels = { note: "", problem: "Problem", why: "Why it mattered", build: "How I built it", result: "What happened", broke: "What broke" };
+    for (const e of ENTRIES) {
+      const a = el("article", "", document.getElementById("entries"));
+      a.className = "entry reveal";
+      const t = el("time", new Date(e.date + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }), a);
+      t.dateTime = e.date;
+      const body = el("div", "", a);
+      el("h3", e.title, body);
+      for (const k in labels) if (e[k]) {
+        const p = el("p", "", body);
+        if (labels[k]) el("b", labels[k], p);
+        p.append(e[k]);
+      }
+    }
+
+    // Contact
+    const c = CONTACT, list = document.getElementById("links");
+    const found = [
+      c.email && ["Email " + c.email, "mailto:" + c.email],
+      c.whatsapp && ["WhatsApp +" + c.whatsapp, "https://wa.me/" + c.whatsapp],
+      c.facebook && ["Facebook", c.facebook],
+      c.linkedin && ["LinkedIn", c.linkedin]
+    ].filter(Boolean);
+    for (const [label, href] of found) { const a = el("a", label, el("li", "", list)); a.href = href; a.target = "_blank"; a.rel = "noopener"; }
+    if (!found.length) el("li", "Contact details are coming soon.", list);
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Flip toggle: indigo and gold trade places
+    const flipBtn = document.querySelector(".flip-toggle");
+    flipBtn.addEventListener("click", () => {
+      flipBtn.setAttribute("aria-pressed", document.documentElement.classList.toggle("flipped"));
+    });
+
+    // Antonym band (content twice so the loop is seamless)
+    const bandHTML = PAIRS.map(([a, b]) => `<s>${a}</s><i>→</i>${b}`).join("<i>✦</i>") + "<i>✦</i>";
+    document.getElementById("band").innerHTML = `<span>${bandHTML}</span><span>${bandHTML}</span>`;
+
+    // Hero lens: a 0-shaped window into the opposite layer.
+    // Follows the mouse, can be dragged or tapped to on touch screens, and drifts over the title when idle.
+    const hero = document.querySelector(".hero");
+    const lens = hero.querySelector(".lens");
+    const title = hero.querySelector(".side:not(.flip) .title");
+    lens.querySelector(".lens-hint").textContent = matchMedia("(hover: hover)").matches ? "Hover to flip" : "Drag the 0";
+    const home = () => {
+      const h = hero.getBoundingClientRect(), t = title.getBoundingClientRect();
+      return [t.left - h.left + t.width * 0.15, t.top - h.top + t.height * 0.45]; // over "Ant", which flips to "Syn"
+    };
+    let [hx, hy] = home(), x = hx, y = hy, tx = x, ty = y, s = motion ? 0 : 1, userUntil = 0, dragging = false, running = false;
+    const place = () => {
+      hero.style.setProperty("--lx", x + "px");
+      hero.style.setProperty("--ly", y + "px");
+      hero.style.setProperty("--s", s);
+    };
+    const aim = e => {
+      const h = hero.getBoundingClientRect();
+      tx = e.clientX - h.left; ty = e.clientY - h.top;
+      userUntil = performance.now() + 2500;
+      hero.classList.add("touched");
+      if (!motion) { x = tx; y = ty; place(); }
+    };
+    hero.addEventListener("pointermove", e => { if (e.pointerType === "mouse" || dragging) aim(e); });
+    hero.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse" && e.target !== lens) aim(e); });
+    lens.addEventListener("pointerdown", e => { dragging = true; lens.setPointerCapture(e.pointerId); aim(e); });
+    lens.addEventListener("pointerup", () => dragging = false);
+    lens.addEventListener("pointercancel", () => dragging = false);
+    addEventListener("resize", () => { [hx, hy] = home(); if (!motion) { x = hx; y = hy; place(); } });
+    place();
+
+    if (motion) {
+      const tick = now => {
+        if (!running) return;
+        if (now > userUntil && !dragging) { // idle: slow figure-8 over the title
+          const t = now / 1000;
+          tx = hx + (1 - Math.cos(t * 0.5)) * Math.min(hero.clientWidth * 0.18, 220);
+          ty = hy + Math.sin(t) * hero.clientHeight * 0.14;
+        }
+        x += (tx - x) * 0.1; y += (ty - y) * 0.1; s += (1 - s) * 0.06;
+        place();
+        requestAnimationFrame(tick);
+      };
+      // only animate while the hero is on screen
+      new IntersectionObserver(([it]) => {
+        if (it.isIntersecting && !running) { running = true; [hx, hy] = home(); requestAnimationFrame(tick); }
+        else if (!it.isIntersecting) running = false;
+      }).observe(hero);
+
+      // Cycle the antonym pairs; inside the lens they read the other way round
+      let i = 0;
+      const base = hero.querySelector(".side:not(.flip)"), flip = hero.querySelector(".side.flip");
+      setInterval(() => {
+        hero.classList.add("out");
+        setTimeout(() => {
+          i = (i + 1) % PAIRS.length;
+          const [a, b] = PAIRS[i];
+          base.querySelector(".from").textContent = a; base.querySelector(".to").textContent = b;
+          flip.querySelector(".from").textContent = b; flip.querySelector(".to").textContent = a;
+          hero.classList.remove("out");
+        }, 300);
+      }, 2800);
+    }
+
+    // Work stage: carousel with colour flood, ticker word, swipe and arrow keys
+    const stage = document.querySelector(".stage");
+    const cards = [...stage.querySelectorAll(".project")];
+    const tickerSpans = stage.querySelectorAll(".ticker-run span");
+    const counter = stage.querySelector(".counter");
+    const status = document.getElementById("stage-status");
+    const pad = n => String(n).padStart(2, "0");
+    let cur = 0;
+    const show = (i, announce = true) => {
+      cur = (i + cards.length) % cards.length;
+      cards.forEach((card, k) => {
+        const d = (k - cur + cards.length) % cards.length;
+        card.dataset.state = d === 0 ? "current" : d === 1 ? "next" : d === cards.length - 1 ? "prev" : "hidden";
+        card.inert = d !== 0;
+      });
+      const card = cards[cur];
+      stage.style.setProperty("--stage-bg", card.dataset.bg);
+      stage.style.setProperty("--stage-fg", card.dataset.fg);
+      tickerSpans.forEach(s => s.textContent = (card.dataset.word + " · ").repeat(4));
+      counter.textContent = `${pad(cur + 1)} / ${pad(cards.length)}`;
+      if (announce) status.textContent = `Project ${cur + 1} of ${cards.length}: ${card.querySelector("h3").firstChild.textContent.trim()}`;
+    };
+    show(0, false);
+    stage.querySelector(".prev").addEventListener("click", () => show(cur - 1));
+    stage.querySelector(".next").addEventListener("click", () => show(cur + 1));
+    stage.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") show(cur - 1);
+      if (e.key === "ArrowRight") show(cur + 1);
+    });
+    const track = stage.querySelector(".track");
+    let dragX = null;
+    track.addEventListener("pointerdown", e => dragX = e.clientX);
+    track.addEventListener("pointerup", e => {
+      const start = dragX; dragX = null;
+      if (start !== null && Math.abs(e.clientX - start) > 50) show(cur + (e.clientX < start ? 1 : -1));
+      else { const card = e.target.closest(".project"); if (card && card.dataset.state !== "current") show(cards.indexOf(card)); }
+    });
+    track.addEventListener("pointercancel", () => dragX = null);
+
+    // Build story: one step per screen while scrolling
+    const story = document.querySelector(".story");
+    const steps = [...story.querySelectorAll(".story-steps li")];
+    if (motion) {
+      const pin = story.querySelector(".story-pin");
+      const word = story.querySelector(".story-word");
+      const dots = story.querySelector(".story-dots");
+      steps.forEach(() => el("span", "", dots));
+      story.style.setProperty("--n", steps.length);
+      let last = -1, frame = 0;
+      const measure = () => {
+        frame = 0;
+        const total = story.offsetHeight - innerHeight;
+        const p = total > 0 ? clamp(-story.getBoundingClientRect().top / total) : 0;
+        const i = Math.min(steps.length - 1, Math.floor(p * steps.length));
+        if (i === last) return;
+        last = i;
+        steps.forEach((s, k) => s.classList.toggle("on", k === i));
+        [...dots.children].forEach((d, k) => d.classList.toggle("on", k <= i));
+        pin.style.setProperty("--sbg", steps[i].dataset.bg);
+        pin.style.setProperty("--sfg", steps[i].dataset.fg);
+        word.textContent = steps[i].dataset.word;
+        word.classList.remove("pop"); word.offsetWidth; word.classList.add("pop");
+      };
+      addEventListener("scroll", () => { if (!frame) frame = requestAnimationFrame(measure); }, { passive: true });
+      addEventListener("resize", () => { last = -1; measure(); });
+      measure();
+    }
+
+    // Scroll reveal
+    if (motion && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver(items => items.forEach(it => {
+        if (it.isIntersecting) { it.target.classList.add("in"); io.unobserve(it.target); }
+      }), { threshold: 0.15 });
+      document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+    } else {
+      document.querySelectorAll(".reveal").forEach(n => n.classList.add("in"));
+    }
+  </script>
+</body>
+</html>
