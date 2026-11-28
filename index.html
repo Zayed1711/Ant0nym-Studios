@@ -208,7 +208,7 @@
 
   <script>
     // 1. Contact: fill in what you want shown. Empty ones stay hidden.
-    const CONTACT = { email: "bm.zayed1711@gmail.com", whatsapp: "" /* digits with country code, e.g. 8801XXXXXXXXX */, facebook: "https://www.facebook.com/profile.php?id=61597006501099", facebookMe: "https://www.facebook.com/Zayed1711/", linkedin: "https://www.linkedin.com/in/bmzayed1711/" };
+    const CONTACT = { email: "bm.zayed1711@gmail.com", whatsapp: "" /* digits with country code, e.g. 8801XXXXXXXXX */, facebook: "https://www.facebook.com/profile.php?id=61597006501099", facebookMe: "https://www.facebook.com/Zayed1711/", linkedin: "https://www.linkedin.com/in/bmzayed1711/", github: "https://github.com/Zayed1711" };
 
     // 2. Journal: add new entries at the TOP. Leave out any field you don't need.
     const ENTRIES = [
@@ -246,7 +246,8 @@
       c.whatsapp && ["WhatsApp +" + c.whatsapp, "https://wa.me/" + c.whatsapp],
       c.facebook && ["Ant0nym on Facebook", c.facebook],
       c.facebookMe && ["Zayed on Facebook", c.facebookMe],
-      c.linkedin && ["LinkedIn", c.linkedin]
+      c.linkedin && ["LinkedIn", c.linkedin],
+      c.github && ["GitHub", c.github]
     ].filter(Boolean);
     for (const [label, href] of found) { const a = el("a", label, el("li", "", list)); a.href = href; a.target = "_blank"; a.rel = "noopener"; }
     if (!found.length) el("li", "Contact details are coming soon.", list);
