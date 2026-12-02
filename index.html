@@ -112,6 +112,18 @@
             </div>
           </article>
 
+          <article class="project" data-bg="#f4f1ea" data-fg="#1d1b6b" data-word="One classroom">
+            <div class="card">
+              <p class="pair"><del><span class="sr-only">From </span>Scattered</del><ins><span class="sr-only">to </span>One classroom</ins></p>
+              <div class="project-title">
+                <h3>Lumen Academy</h3>
+                <span class="status live">Live demo</span>
+              </div>
+              <p>An EdTech platform for coaching centres: batch-wise classrooms, Cornell study mode beside every lecture, assignments with grades, and a bKash/Nagad payment desk.</p>
+              <a class="link" href="https://ed-tech-demo-eight.vercel.app/" target="_blank" rel="noopener">See the demo <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
           <article class="project" data-bg="var(--coral)" data-fg="#14142b" data-word="Your idea">
             <div class="card">
               <p class="pair open"><del><span class="sr-only">From </span>Your problem</del><ins><span class="sr-only">to </span>Next build</ins></p>
@@ -127,7 +139,7 @@
 
         <div class="stage-nav">
           <button type="button" class="prev" aria-label="Previous project">←</button>
-          <p class="counter" aria-hidden="true">01 / 04</p>
+          <p class="counter" aria-hidden="true">01 / 05</p>
           <button type="button" class="next" aria-label="Next project">→</button>
         </div>
         <p class="sr-only" aria-live="polite" id="stage-status"></p>
@@ -146,6 +158,15 @@
           <li><h4><a href="https://zayed1711.github.io/Hotel-Kollol/" target="_blank" rel="noopener">Hotel Kollol</a></h4><p>Laboni Point, Cox's Bazar <span aria-hidden="true">↗</span></p></li>
           <li><h4><a href="https://zayed1711.github.io/Hotel-Sea-Shore/" target="_blank" rel="noopener">Hotel Sea Shore</a></h4><p>Marine Drive, Cox's Bazar <span aria-hidden="true">↗</span></p></li>
           <li><h4><a href="https://zayed1711.github.io/Hotel-Base-Template/" target="_blank" rel="noopener">Base hotel template</a></h4><p>Start here, any hotel <span aria-hidden="true">↗</span></p></li>
+        </ul>
+      </div>
+      <div class="demos">
+        <div class="demos-head reveal">
+          <h3>EdTech demo</h3>
+          <p>A learning platform for coaching centres and schools, ready to brand for any institution. A demo build, not a live institution's site.</p>
+        </div>
+        <ul class="demo-list reveal">
+          <li><h4><a href="https://ed-tech-demo-eight.vercel.app/" target="_blank" rel="noopener">Lumen Academy</a></h4><p>Classrooms, Cornell notes, grades, payments <span aria-hidden="true">↗</span></p></li>
         </ul>
       </div>
     </section>
@@ -212,6 +233,7 @@
 
     // 2. Journal: add new entries at the TOP. Leave out any field you don't need.
     const ENTRIES = [
+      { date: "2026-12-02", title: "An EdTech demo: Lumen Academy", problem: "Coaching centres run their classes across Facebook groups, Drive links and payment screenshots. Students watch recorded lectures passively and forget them.", why: "When classes, notes, deadlines and payments live in different places, teachers lose track and students lose the thread.", build: "Lumen Academy: batch-wise classrooms for recorded classes, PDFs, slides and live links; a Cornell study mode where cues jump to the exact video moment or PDF page; assignments with grades and feedback; and a payment desk where admins approve bKash, Nagad or bank transaction IDs, with duplicate IDs flagged.", result: "A live demo at ed-tech-demo-eight.vercel.app, listed under Work and the new EdTech demo section." },
       { date: "2026-11-29", title: "Waypoint, day one", problem: "Students in Bangladesh pay agents to plan a study-abroad journey they could plan themselves. The real costs, deadlines and visa steps are scattered across agency pages and Facebook groups.", why: "Nobody hands a student one honest plan, with dates, from where they are today to the day they fly.", build: "Waypoint: a free tracker that turns a student's stage and destination into a year-by-year journey, with costs and deadlines taken from official sources for each country, and a scam check.", result: "The journey engine, the country data, sign-in and the landing page are in place. Today I started a 3D journey stage and a form to hear from students directly before building more." },
       { date: "2026-11-27", title: "Day one", note: "Ant0nym Studios starts today. I'll log the problems I run into, the ideas I want to try, and what I build with vibe coding." }
       // { date: "", title: "", problem: "", why: "", build: "", result: "", broke: "" }
