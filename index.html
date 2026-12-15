@@ -83,7 +83,7 @@
                 <h3>KhoboraKhobor <span class="bn" lang="bn">খবরাখবর</span></h3>
                 <span class="status live">Live</span>
               </div>
-              <p>Daily current affairs in one place for job and BCS exam candidates, so they don't have to work through piles of newspapers or wait for a monthly book.</p>
+              <p>Daily current affairs in one place for job and BCS exam candidates, so they don't have to work through piles of newspapers or wait for a monthly book. A daily MCQ, a weekly model test marked automatically, and a word-a-day reel keep it going.</p>
               <a class="link" href="https://kkhobor.com" target="_blank" rel="noopener">Visit kkhobor.com <span aria-hidden="true">↗</span></a>
             </div>
           </article>
@@ -107,7 +107,7 @@
                 <h3>Lumen</h3>
                 <span class="status open">On GitHub</span>
               </div>
-              <p>Ant0nym Studios' learning platform. Students build free study spaces from YouTube lectures and PDFs, coaching centres run classrooms, teachers grade work, and Cornell notes sit beside every lesson so it sticks.</p>
+              <p>A learning platform, now open source. Students build free study spaces from YouTube lectures and PDFs, coaching centres run classrooms, teachers grade work, and Cornell notes sit beside every lesson so it sticks.</p>
               <a class="link" href="https://github.com/Zayed1711/Ed-Tech-Demo" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
@@ -119,7 +119,7 @@
                 <h3>Night Watch</h3>
                 <span class="status open">On GitHub</span>
               </div>
-              <p>A bank fraud rule engine from the RUET Byte City AI Hackathon. Analysts write rules in plain English, AI only translates them, and plain code makes every decision, so each decline can be explained.</p>
+              <p>A bank fraud rule engine from the RUET Byte City AI Hackathon, now open source. Analysts write rules in plain English, AI only translates them, and plain code makes every decision, so each decline can be explained.</p>
               <a class="link" href="https://github.com/Zayed1711/Nightwatch" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
@@ -151,7 +151,7 @@
 
         <div class="stage-nav">
           <button type="button" class="prev" aria-label="Previous project">←</button>
-          <p class="counter" aria-hidden="true">01 / 07</p>
+          <p class="counter" aria-hidden="true">01 / 06</p>
           <button type="button" class="next" aria-label="Next project">→</button>
         </div>
         <p class="sr-only" aria-live="polite" id="stage-status"></p>
@@ -245,7 +245,9 @@
 
     // 2. Journal: add new entries at the TOP. Leave out any field you don't need.
     const ENTRIES = [
+      { date: "2026-12-15", title: "Two projects move to GitHub", note: "My server now runs only what people use every day: KhoboraKhobor and Waypoint. Lumen and Night Watch came off it, and their code is open on GitHub, where anyone can read it or run it. JaChai is off the list." },
       { date: "2026-12-15", title: "Wolverine, my final-year project", problem: "When a web app like a mobile wallet fails or is attacked, a developer fixes it by hand. Until then the problem stays open: a failed or doubled transaction costs real money, and an attack can expose private records.", why: "Monitoring only alerts, blocking a request doesn't fix the code, and repair tools don't protect the service while a fix is made. Putting unchecked AI code on a live system that handles money is unsafe.", build: "Wolverine works like the human body. Pain: rules and an anomaly model detect three errors (missing value, database timeout, duplicate transaction) and three attacks (SQL injection, brute-force login, bulk data dumping). Brain: a small knowledge graph works out what broke and what it affects. Clot: fixed safe actions stop the damage, like undoing a transaction, switching off a feature or blocking an IP; no AI-written code, and the AI never touches balances. Heal: a small local model writes a fix, tested in a sandbox in at most five tries and approved by a developer. Memory: the verified fix is saved for next time. It will run on a mock wallet built with Flask and PostgreSQL.", result: "Title defense report submitted on 14 December. The first part, catching errors, masking secrets and testing fixes in a sandbox, is already built. Next: the mock wallet, then measuring how fast damage is stopped, how often fixes work, repair time and false alarms." },
+      { date: "2026-12-11", title: "KhoboraKhobor runs itself", problem: "A current-affairs site for exam candidates only helps if something new is waiting every day, and I can't write, mark and post all of it by hand.", why: "Students preparing for BCS and bank exams need daily practice and a weekly test, and they find out about it on Facebook, not by visiting a site.", build: "Every Thursday AI drafts the weekly model test from that week's news, with a BCS-style translation question, and it publishes itself on Friday morning; AI gives the first marks on written answers. The Facebook page gets image cards for the day's facts and MCQ, with the answer the next morning and a merit list on Saturday. A word-a-day reel, আজকের শব্দ, explains one term from the news in under a minute.", result: "The first reel went out on 11 December, and the first automatic exam publishes on Friday 18 December. Free for everyone until 31 December." },
       { date: "2026-12-10", title: "Night Watch, at the RUET hackathon", problem: "Byte City AI Hackathon at RUET CSE Fest, Mission 01: a bank's fraud analysts write their rules in plain English, while payments arrive all night, late, repeated or missing.", why: "A fraud engine that guesses is worse than none. Every balance has to stay right, and every decline has to be explained.", build: "Night Watch, an HTTP API built in one day. Gemini only translates each English rule into JSON, and plain code checks that translation against the numbers and words in the sentence. Code makes every decision: putting events back in order, balances, holds, freezes and analyst verdicts, 49 features a rule can read, and strict rule evaluation. If a rule can't be translated, the old rules stay. A small demo page lets anyone type their own rule and watch it block a card-testing attack.", result: "Live at nightwatch.antonymstudios.com, with a one-minute check script and a Bangla and English guide for the judges." },
       { date: "2026-12-05", title: "Waypoint goes live", problem: "Students in Bangladesh still pay agencies to plan a study-abroad journey they could plan themselves, because real costs, deadlines and visa steps are scattered and hard to trust.", why: "Agencies charge hidden package fees, hold documents and promise scholarships that don't exist. Free, honest information takes away their leverage.", build: "Waypoint is now live at waypoint.antonymstudios.com: 18 country hubs with real costs in BDT and embassy visa steps, a university search filtered by budget, government scholarships, an IELTS masterclass, an agency scam check, and mentors already studying abroad. A tracker app turns two years of prep into a game, with ranks from E to S, a flight progress bar and daily quests.", result: "Free for every student, and listed under Work and Platforms next to Lumen." },
       { date: "2026-12-04", title: "Lumen becomes a platform", problem: "Students in Bangladesh learn from YouTube, PDFs and coaching-centre classes, with the material scattered across Messenger groups and Drive links. Most of what they watch is forgotten within days, and coaching centres still hand out work on Facebook groups and paper registers.", why: "Watching isn't learning. Without notes tied to the lesson and one place for class work, students forget and teachers lose track.", build: "Lumen now lives at lumen.antonymstudios.com as Ant0nym Studios' own learning platform. Students make free study spaces from YouTube lectures, PDF, PowerPoint and Word files, with Cornell notes beside every lesson: cues that jump to the exact video moment or PDF page, recall mode, snips of slides pasted into the notes, and PDF export. Coaching centres create classrooms that students join with an ID and password, enrol their teachers, and teachers post materials and assignments and grade each submission. A pop-up dictionary, a Pomodoro timer and a study dashboard round it off.", result: "Live on its own subdomain and listed under Work and the new Platforms section. Next: a Bangla interface and email notifications." },
